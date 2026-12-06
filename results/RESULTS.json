@@ -1,0 +1,808 @@
+{
+ "episode": "ep11",
+ "generated": "2026-12-06 09:46:42",
+ "placeholders": {
+  "T_UNIFORM": {
+   "value": 2530.21,
+   "say": "42:10",
+   "src": "diameter.uniform.t_one"
+  },
+  "T_UNIFORM_MMSS": {
+   "value": "42:10",
+   "say": null,
+   "src": "diameter.uniform.t_one"
+  },
+  "TC_UNIFORM": {
+   "value": 1265.1,
+   "say": "21:05",
+   "src": "diameter.uniform.t_centre"
+  },
+  "VMAX_UNIFORM": {
+   "value": 7.91,
+   "say": null,
+   "src": "diameter.uniform.v_max (km/s)"
+  },
+  "T_PREM": {
+   "value": 2290.65,
+   "say": "38:11",
+   "src": "diameter.prem.t_one"
+  },
+  "T_PREM_MMSS": {
+   "value": "38:11",
+   "say": null,
+   "src": "diameter.prem.t_one"
+  },
+  "TC_PREM": {
+   "value": 1145.33,
+   "say": "19:05",
+   "src": "diameter.prem.t_centre"
+  },
+  "VMAX_PREM": {
+   "value": 9.92,
+   "say": null,
+   "src": "diameter.prem.v_max (km/s)"
+  },
+  "T_CONST": {
+   "value": 2277.99,
+   "say": "37:58",
+   "src": "diameter.const.t_one"
+  },
+  "T_CONST_MMSS": {
+   "value": "37:58",
+   "say": null,
+   "src": "diameter.const.t_one"
+  },
+  "TC_CONST": {
+   "value": 1138.99,
+   "say": "18:59",
+   "src": "diameter.const.t_centre"
+  },
+  "VMAX_CONST": {
+   "value": 11.19,
+   "say": null,
+   "src": "diameter.const.v_max (km/s)"
+  },
+  "DT_UNI_PREM_S": {
+   "value": 239.6,
+   "say": null,
+   "src": "diameter uniform - prem (s)"
+  },
+  "G_MAX": {
+   "value": 10.69,
+   "say": null,
+   "src": "prem.g_max"
+  },
+  "G_MAX_R_KM": {
+   "value": 3480,
+   "say": null,
+   "src": "prem.g_max_r_km"
+  },
+  "G_SURF": {
+   "value": 9.822,
+   "say": null,
+   "src": "prem.g_surf"
+  },
+  "CORE_MASS_PCT": {
+   "value": 32.5,
+   "say": null,
+   "src": "prem.core_mass_frac"
+  },
+  "CORE_VOL_PCT": {
+   "value": 16.3,
+   "say": null,
+   "src": "prem.core_vol_frac"
+  },
+  "P_CENTRE_GPA": {
+   "value": 364,
+   "say": null,
+   "src": "prem.P_centre_GPa"
+  },
+  "IMP_UNI_T": {
+   "value": 1265.1,
+   "say": "21:05",
+   "src": "implode.uniform_spread"
+  },
+  "IMP_UNI_SPREAD_S": {
+   "value": 0.0,
+   "say": null,
+   "src": "implode.uniform_spread max - min"
+  },
+  "IMP_PREM_TMIN": {
+   "value": 821.2,
+   "say": "13:41",
+   "src": "implode.prem_spread.t_min"
+  },
+  "IMP_PREM_TMAX": {
+   "value": 1145.3,
+   "say": "19:05",
+   "src": "implode.prem_spread.t_max"
+  },
+  "WALL_T_1M": {
+   "value": 12.8,
+   "say": null,
+   "src": "rotation.prem.equator.hit_t[1.0]"
+  },
+  "WALL_DEPTH_1M_KM": {
+   "value": 0.8,
+   "say": null,
+   "src": "rotation.prem.equator.hit_depth_m[1.0]"
+  },
+  "WALL_T_10M": {
+   "value": 27.6,
+   "say": null,
+   "src": "rotation.prem.equator.hit_t[10.0]"
+  },
+  "WALL_DEPTH_10M_KM": {
+   "value": 3.73,
+   "say": null,
+   "src": "rotation.prem.equator.hit_depth_m[10.0]"
+  },
+  "WALL_T_100M": {
+   "value": 59.5,
+   "say": null,
+   "src": "rotation.prem.equator.hit_t[100.0]"
+  },
+  "WALL_DEPTH_100M_KM": {
+   "value": 17.31,
+   "say": null,
+   "src": "rotation.prem.equator.hit_depth_m[100.0]"
+  },
+  "WALL_T_1000M": {
+   "value": 128.1,
+   "say": null,
+   "src": "rotation.prem.equator.hit_t[1000.0]"
+  },
+  "WALL_DEPTH_1000M_KM": {
+   "value": 80.42,
+   "say": null,
+   "src": "rotation.prem.equator.hit_depth_m[1000.0]"
+  },
+  "WALL_T_10000M": {
+   "value": 276.3,
+   "say": null,
+   "src": "rotation.prem.equator.hit_t[10000.0]"
+  },
+  "WALL_DEPTH_10000M_KM": {
+   "value": 374.84,
+   "say": null,
+   "src": "rotation.prem.equator.hit_depth_m[10000.0]"
+  },
+  "DRIFT_MAX_KM": {
+   "value": 807,
+   "say": null,
+   "src": "rotation.prem.equator.dmax_km"
+  },
+  "EXIT_OFF_KM": {
+   "value": 809,
+   "say": null,
+   "src": "rotation.prem.equator.exit_off_km"
+  },
+  "EXIT_EAST": {
+   "value": false,
+   "say": null,
+   "src": "rotation.prem.equator.exit_east"
+  },
+  "FRICTIONLESS_T": {
+   "value": 2294.0,
+   "say": "38:14",
+   "src": "rotation.frictionless.prem.t_equator"
+  },
+  "FRICTIONLESS_DT_S": {
+   "value": 3.3,
+   "say": null,
+   "src": "rotation.frictionless.prem.dt_s"
+  },
+  "SIDE_G": {
+   "value": 0.147,
+   "say": null,
+   "src": "rotation.frictionless.prem.side_g_max"
+  },
+  "POLE_DRIFT_M": {
+   "value": 4.949920218836965e-11,
+   "say": null,
+   "src": "rotation.pole.dmax_m"
+  },
+  "WALL_T_10M_LAT30": {
+   "value": 23.8,
+   "say": null,
+   "src": "rotation.lat.hit_t[10][30]"
+  },
+  "WALL_T_10M_LAT45": {
+   "value": 23.2,
+   "say": null,
+   "src": "rotation.lat.hit_t[10][45]"
+  },
+  "WALL_T_10M_LAT60": {
+   "value": 25.1,
+   "say": null,
+   "src": "rotation.lat.hit_t[10][60]"
+  },
+  "WALL_T_10M_LAT80": {
+   "value": 38.9,
+   "say": null,
+   "src": "rotation.lat.hit_t[10][80]"
+  },
+  "AIR_VT": {
+   "value": 55.0,
+   "say": null,
+   "src": "FACTS \u00a74 (input)"
+  },
+  "AIR_T_WITHIN_1000KM_H": {
+   "value": 29.4,
+   "say": null,
+   "src": "air.sea.t_within_km[1000] (hours)"
+  },
+  "AIR_T_WITHIN_100KM_H": {
+   "value": 40.7,
+   "say": null,
+   "src": "air.sea.t_within_km[100] (hours)"
+  },
+  "AIR_T_WITHIN_10KM_H": {
+   "value": 44.3,
+   "say": null,
+   "src": "air.sea.t_within_km[10] (hours)"
+  },
+  "AIR_T_WITHIN_1KM_H": {
+   "value": 45.4,
+   "say": null,
+   "src": "air.sea.t_within_km[1] (hours)"
+  },
+  "AIR_TC_H": {
+   "value": 45.7,
+   "say": null,
+   "src": "air.sea.t_centre (hours)"
+  },
+  "AIR_F_SHORT_1KM": {
+   "value": 3.981071705534969e-09,
+   "say": null,
+   "src": "air.f_for_short_km[1]"
+  },
+  "AIR_F_SHORT_10KM": {
+   "value": 3.981071705534969e-08,
+   "say": null,
+   "src": "air.f_for_short_km[10]"
+  },
+  "AIR_F_SHORT_100KM": {
+   "value": 3.981071705534969e-07,
+   "say": null,
+   "src": "air.f_for_short_km[100]"
+  },
+  "AIR_OVERSHOOT_M": {
+   "value": 154,
+   "say": null,
+   "src": "air.sea.x_far_m (metres past the centre)"
+  },
+  "AIR_SEA_VMAX": {
+   "value": 57.4,
+   "say": null,
+   "src": "air.sea.v_max (m/s)"
+  },
+  "AIR_SHORT_F0_KM": {
+   "value": null,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-0"
+  },
+  "AIR_SHORT_F1_KM": {
+   "value": null,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-1"
+  },
+  "AIR_SHORT_F2_KM": {
+   "value": null,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-2"
+  },
+  "AIR_SHORT_F3_KM": {
+   "value": 6217.083,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-3"
+  },
+  "AIR_SHORT_F4_KM": {
+   "value": 4962.367,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-4"
+  },
+  "AIR_SHORT_F5_KM": {
+   "value": 1747.959,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-5"
+  },
+  "AIR_SHORT_F6_KM": {
+   "value": 238.287,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-6"
+  },
+  "AIR_SHORT_F7_KM": {
+   "value": 24.807,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-7"
+  },
+  "AIR_SHORT_F8_KM": {
+   "value": 2.493,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-8"
+  },
+  "AIR_SHORT_F9_KM": {
+   "value": 0.25,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-9"
+  },
+  "AIR_SHORT_F10_KM": {
+   "value": 0.025,
+   "say": null,
+   "src": "air.short_of_surface_km at f = 1e-10"
+  },
+  "CH_LON_PAR_UNIFORM": {
+   "value": 2530.2,
+   "say": "42:10",
+   "src": "chords.routes.LON-PAR.uniform.t_one"
+  },
+  "CH_LON_PAR_PREM": {
+   "value": 2529.9,
+   "say": "42:10",
+   "src": "chords.routes.LON-PAR.prem.t_one"
+  },
+  "CH_LON_PAR_VMAX_KMH": {
+   "value": 768,
+   "say": null,
+   "src": "chords.routes.LON-PAR.prem.v_max x 3.6"
+  },
+  "CH_LON_PAR_DEPTH_KM": {
+   "value": 2.3,
+   "say": null,
+   "src": "chords.routes.LON-PAR.depth_km"
+  },
+  "CH_LON_PAR_CHORD_KM": {
+   "value": 344,
+   "say": null,
+   "src": "chords.routes.LON-PAR.chord_km"
+  },
+  "CH_NYC_LA_UNIFORM": {
+   "value": 2530.2,
+   "say": "42:10",
+   "src": "chords.routes.NYC-LA.uniform.t_one"
+  },
+  "CH_NYC_LA_PREM": {
+   "value": 2510.6,
+   "say": "41:51",
+   "src": "chords.routes.NYC-LA.prem.t_one"
+  },
+  "CH_NYC_LA_VMAX_KMH": {
+   "value": 8790,
+   "say": null,
+   "src": "chords.routes.NYC-LA.prem.v_max x 3.6"
+  },
+  "CH_NYC_LA_DEPTH_KM": {
+   "value": 301.5,
+   "say": null,
+   "src": "chords.routes.NYC-LA.depth_km"
+  },
+  "CH_NYC_LA_CHORD_KM": {
+   "value": 3873,
+   "say": null,
+   "src": "chords.routes.NYC-LA.chord_km"
+  },
+  "CH_UNI_SPREAD_S": {
+   "value": 0.0,
+   "say": null,
+   "src": "chords.uniform.t_one max - min (s)"
+  },
+  "PASS_VAC_AMP_DAY1_KM": {
+   "value": 6370.99982306578,
+   "say": null,
+   "src": "passes.runs[f=0.0].amp_day1_km"
+  },
+  "PASS_VAC_AMP_DAY7_KM": {
+   "value": 6370.9998256751,
+   "say": null,
+   "src": "passes.runs[f=0.0].amp_day7_km"
+  },
+  "PASS_VAC_AMP_DAY30_KM": {
+   "value": 6370.999900680048,
+   "say": null,
+   "src": "passes.runs[f=0.0].amp_day30_km"
+  },
+  "PASS_VAC_PASSES_DAY1": {
+   "value": 37,
+   "say": null,
+   "src": "passes.runs[f=0.0].passes_day1"
+  },
+  "PASS_VAC_PASSES_DAY7": {
+   "value": 264,
+   "say": null,
+   "src": "passes.runs[f=0.0].passes_day7"
+  },
+  "PASS_VAC_PASS_BELOW_1000KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=0.0].pass_below_1000km"
+  },
+  "PASS_VAC_PASS_BELOW_100KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=0.0].pass_below_100km"
+  },
+  "PASS_VAC_T_BELOW_100KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=0.0].t_below_100km"
+  },
+  "PASS_VAC_T_BELOW_1000KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=0.0].t_below_1000km"
+  },
+  "PASS_F7_AMP_DAY1_KM": {
+   "value": 5544.825715093508,
+   "say": null,
+   "src": "passes.runs[f=1e-07].amp_day1_km"
+  },
+  "PASS_F7_AMP_DAY7_KM": {
+   "value": 3090.0235838547537,
+   "say": null,
+   "src": "passes.runs[f=1e-07].amp_day7_km"
+  },
+  "PASS_F7_AMP_DAY30_KM": {
+   "value": 1177.1525220311341,
+   "say": null,
+   "src": "passes.runs[f=1e-07].amp_day30_km"
+  },
+  "PASS_F7_PASSES_DAY1": {
+   "value": 39,
+   "say": null,
+   "src": "passes.runs[f=1e-07].passes_day1"
+  },
+  "PASS_F7_PASSES_DAY7": {
+   "value": 317,
+   "say": null,
+   "src": "passes.runs[f=1e-07].passes_day7"
+  },
+  "PASS_F7_PASS_BELOW_1000KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=1e-07].pass_below_1000km"
+  },
+  "PASS_F7_PASS_BELOW_100KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=1e-07].pass_below_100km"
+  },
+  "PASS_F7_T_BELOW_100KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=1e-07].t_below_100km"
+  },
+  "PASS_F7_T_BELOW_1000KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=1e-07].t_below_1000km"
+  },
+  "PASS_F6_AMP_DAY1_KM": {
+   "value": 2575.214965707577,
+   "say": null,
+   "src": "passes.runs[f=1e-06].amp_day1_km"
+  },
+  "PASS_F6_AMP_DAY7_KM": {
+   "value": 569.0877591531298,
+   "say": null,
+   "src": "passes.runs[f=1e-06].amp_day7_km"
+  },
+  "PASS_F6_AMP_DAY30_KM": {
+   "value": 142.9132089194866,
+   "say": null,
+   "src": "passes.runs[f=1e-06].amp_day30_km"
+  },
+  "PASS_F6_PASSES_DAY1": {
+   "value": 46,
+   "say": null,
+   "src": "passes.runs[f=1e-06].passes_day1"
+  },
+  "PASS_F6_PASSES_DAY7": {
+   "value": 359,
+   "say": null,
+   "src": "passes.runs[f=1e-06].passes_day7"
+  },
+  "PASS_F6_PASS_BELOW_1000KM": {
+   "value": 185,
+   "say": null,
+   "src": "passes.runs[f=1e-06].pass_below_1000km"
+  },
+  "PASS_F6_PASS_BELOW_100KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=1e-06].pass_below_100km"
+  },
+  "PASS_F6_T_BELOW_100KM": {
+   "value": null,
+   "say": null,
+   "src": "passes.runs[f=1e-06].t_below_100km"
+  },
+  "PASS_F6_T_BELOW_1000KM": {
+   "value": 317025.1420689678,
+   "say": null,
+   "src": "passes.runs[f=1e-06].t_below_1000km"
+  },
+  "PASS_F5_AMP_DAY1_KM": {
+   "value": 414.4630422067749,
+   "say": null,
+   "src": "passes.runs[f=1e-05].amp_day1_km"
+  },
+  "PASS_F5_AMP_DAY7_KM": {
+   "value": 62.13280420599853,
+   "say": null,
+   "src": "passes.runs[f=1e-05].amp_day7_km"
+  },
+  "PASS_F5_AMP_DAY30_KM": {
+   "value": 14.603172033614173,
+   "say": null,
+   "src": "passes.runs[f=1e-05].amp_day30_km"
+  },
+  "PASS_F5_PASSES_DAY1": {
+   "value": 51,
+   "say": null,
+   "src": "passes.runs[f=1e-05].passes_day1"
+  },
+  "PASS_F5_PASSES_DAY7": {
+   "value": 367,
+   "say": null,
+   "src": "passes.runs[f=1e-05].passes_day7"
+  },
+  "PASS_F5_PASS_BELOW_1000KM": {
+   "value": 19,
+   "say": null,
+   "src": "passes.runs[f=1e-05].pass_below_1000km"
+  },
+  "PASS_F5_PASS_BELOW_100KM": {
+   "value": 227,
+   "say": null,
+   "src": "passes.runs[f=1e-05].pass_below_100km"
+  },
+  "PASS_F5_T_BELOW_100KM": {
+   "value": 374330.82294322853,
+   "say": null,
+   "src": "passes.runs[f=1e-05].t_below_100km"
+  },
+  "PASS_F5_T_BELOW_1000KM": {
+   "value": 32597.93377940555,
+   "say": null,
+   "src": "passes.runs[f=1e-05].t_below_1000km"
+  },
+  "PASS_F4_AMP_DAY1_KM": {
+   "value": 43.81985045656699,
+   "say": null,
+   "src": "passes.runs[f=0.0001].amp_day1_km"
+  },
+  "PASS_F4_AMP_DAY7_KM": {
+   "value": 6.281727388568285,
+   "say": null,
+   "src": "passes.runs[f=0.0001].amp_day7_km"
+  },
+  "PASS_F4_AMP_DAY30_KM": {
+   "value": 1.464070578062544,
+   "say": null,
+   "src": "passes.runs[f=0.0001].amp_day30_km"
+  },
+  "PASS_F4_PASSES_DAY1": {
+   "value": 52,
+   "say": null,
+   "src": "passes.runs[f=0.0001].passes_day1"
+  },
+  "PASS_F4_PASSES_DAY7": {
+   "value": 367,
+   "say": null,
+   "src": "passes.runs[f=0.0001].passes_day7"
+  },
+  "PASS_F4_PASS_BELOW_1000KM": {
+   "value": 2,
+   "say": null,
+   "src": "passes.runs[f=0.0001].pass_below_1000km"
+  },
+  "PASS_F4_PASS_BELOW_100KM": {
+   "value": 23,
+   "say": null,
+   "src": "passes.runs[f=0.0001].pass_below_100km"
+  },
+  "PASS_F4_T_BELOW_100KM": {
+   "value": 38610.32697870048,
+   "say": null,
+   "src": "passes.runs[f=0.0001].t_below_100km"
+  },
+  "PASS_F4_T_BELOW_1000KM": {
+   "value": 4059.1175756120274,
+   "say": null,
+   "src": "passes.runs[f=0.0001].t_below_1000km"
+  },
+  "PASS_F3_AMP_DAY1_KM": {
+   "value": 4.568132934870359,
+   "say": null,
+   "src": "passes.runs[f=0.001].amp_day1_km"
+  },
+  "PASS_F3_AMP_DAY7_KM": {
+   "value": 0.6318642592177218,
+   "say": null,
+   "src": "passes.runs[f=0.001].amp_day7_km"
+  },
+  "PASS_F3_AMP_DAY30_KM": {
+   "value": 0.14660668871524696,
+   "say": null,
+   "src": "passes.runs[f=0.001].amp_day30_km"
+  },
+  "PASS_F3_PASSES_DAY1": {
+   "value": 50,
+   "say": null,
+   "src": "passes.runs[f=0.001].passes_day1"
+  },
+  "PASS_F3_PASSES_DAY7": {
+   "value": 365,
+   "say": null,
+   "src": "passes.runs[f=0.001].passes_day7"
+  },
+  "PASS_F3_PASS_BELOW_1000KM": {
+   "value": 1,
+   "say": null,
+   "src": "passes.runs[f=0.001].pass_below_1000km"
+  },
+  "PASS_F3_PASS_BELOW_100KM": {
+   "value": 2,
+   "say": null,
+   "src": "passes.runs[f=0.001].pass_below_100km"
+  },
+  "PASS_F3_T_BELOW_100KM": {
+   "value": 7126.322334419648,
+   "say": null,
+   "src": "passes.runs[f=0.001].t_below_100km"
+  },
+  "PASS_F3_T_BELOW_1000KM": {
+   "value": 5441.690600789138,
+   "say": null,
+   "src": "passes.runs[f=0.001].t_below_1000km"
+  },
+  "PERIOD_PREM": {
+   "value": 4581.3,
+   "say": "76:21",
+   "src": "2 x diameter.prem.t_one"
+  },
+  "VALID_ALL": {
+   "value": true,
+   "say": null,
+   "src": "validate.all_pass"
+  }
+ },
+ "checks": {
+  "V1_table": {
+   "rows": 83,
+   "max_abs_err_gcc": 0.005031274075570025,
+   "pass_": true
+  },
+  "V2_uniform_exact": {
+   "t_one_exact": 2530.2051088523913,
+   "t_one_sim": 2530.205108852834,
+   "dt_err_s": 4.4292391976341605e-10,
+   "max_pos_err_m": 9.12696123123169e-08,
+   "pass_": true
+  },
+  "V3_dop853": {
+   "t_centre_dop": 1145.3255788123186,
+   "t_one_dop": 2290.6511587736236,
+   "t_one_rk4": 2290.65115999203,
+   "diff_s": 1.2184063962195069e-06,
+   "pass_": true
+  },
+  "V4_halving": {
+   "diam_diff_s": -2.5282588467234746e-08,
+   "half_depth_centre_diff_s": -3.899231160175987e-09,
+   "pass_": true
+  },
+  "V5_energy": {
+   "uniform": 3.081372324683042e-11,
+   "prem": 1.7467436196647783e-10,
+   "const": 1.5335918041043272e-05,
+   "pass_": true,
+   "note": "const: g jumps sign at the centre (a kink the fixed step does not resolve); its time is checked against the formula in V6"
+  },
+  "V6_const": {
+   "formula": 2277.9849427238746,
+   "sim": 2277.9859663476873,
+   "diff_s": 0.0010236238126708486,
+   "pass_": true
+  },
+  "V7_pressure": {
+   "sim_GPa": 364.0891376547845,
+   "table_GPa": 364.0,
+   "pass_": true
+  },
+  "V8_coriolis": {
+   "t": [
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0,
+    22.0,
+    23.0,
+    24.0,
+    25.0,
+    26.0,
+    27.0,
+    28.0,
+    29.0,
+    30.0
+   ],
+   "sim_m": [
+    0.029739794913894002,
+    0.05139038469224033,
+    0.08160606335832199,
+    0.12181436035598381,
+    0.17344281187615707,
+    0.23791896180955519,
+    0.3166703627384777,
+    0.41112457687268034,
+    0.5227091770257175,
+    0.6528517475780973,
+    0.8029798854413457,
+    0.9745212010029718,
+    1.168903319025958,
+    1.3875538798474736,
+    1.631900540094648,
+    1.903370973715937,
+    2.203392872959739,
+    2.533393949322999,
+    2.8948019345025386,
+    3.2890445813700353,
+    3.7175496649215347,
+    4.181744978614006,
+    4.683058308564796,
+    5.222917417395365,
+    5.8027500426906045,
+    6.4239838959802
+   ],
+   "formula_m": [
+    0.029842703305703096,
+    0.05156819131225495,
+    0.0818883778708493,
+    0.12223571274015987,
+    0.17404264567886044,
+    0.23874162644562477,
+    0.31776510479912656,
+    0.4125455304980396,
+    0.5245153533010376,
+    0.6551070229667944,
+    0.8057529892539835,
+    0.977885701921279,
+    1.1729376107273544,
+    1.3923411654308835,
+    1.6375288157905403,
+    1.9099330115649982,
+    2.210986202512931,
+    2.5421208383930125,
+    2.9047693689639167,
+    3.300364243984317,
+    3.7303379132128867,
+    4.196122826408301,
+    4.699151433329232,
+    5.240856183734355,
+    5.822669527382342,
+    6.446023914031868
+   ],
+   "max_rel_diff": 0.003448360249234783,
+   "pass_": true
+  },
+  "V9_gtable": {
+   "max_rel_err": 2.562507983583373e-10,
+   "pass_": true
+  },
+  "all_pass": true
+ }
+}

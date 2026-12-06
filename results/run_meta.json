@@ -1,0 +1,25 @@
+{
+ "commit": "unknown",
+ "python": "3.14.3",
+ "numpy": "2.5.4",
+ "machine": "arm64",
+ "system": "macOS-27.2-arm64-arm-64bit-Mach-O",
+ "generated": "2026-12-06 09:46:42",
+ "dt": 0.05,
+ "dt_long": 0.5,
+ "g_table_step_m": 100.0,
+ "v_term": 55.0,
+ "film_sha256": {
+  "air_fan.f32": "9853956368c072ef86b448f81c7e5b6399bfffc6c9fa50e9378f913b4bf7f27a",
+  "chords_prem.f32": "5a8ee866be5fa5a68890883d607ba44c7e3c53f6359d5f69c38ebbc43455077a",
+  "chords_uniform.f32": "fc39495dbefb3b5717851664c019724752dca76d3f88745d6bef29df9ea6cc5e",
+  "diam_const.f32": "55e2295e31ce5ac7fab067883196bbcbe5a69013f933644b996b5b8dfd237104",
+  "diam_prem.f32": "8aa70614c499f2c0ca6434d882de92bcb2b823fc96b04051f9c7c3efec21d3ad",
+  "diam_uniform.f32": "3a3e784cde27db73e0a7792f43a4010f045f8102425e8cbfa4d11118caacbb26",
+  "implode_prem.f32": "b9e8a3c275d85211223d2541b3bdfe49c5e67b07495a765e864b4c9c8e07fd39",
+  "implode_uniform.f32": "e44e46beb5e0f4d6cffdea05adbb3ee9f4b4503157b2e59f606307df04feaf58",
+  "passes.f32": "3766691531084679971b8a9fce79d86267d80d25fc141dae5d0ee32cd2f53005",
+  "rot_prem_eq.f32": "d7368166e01ce59ee0abf059beaefe5db24bd6d8fd716358124519582ea88e3b",
+  "rot_uniform_eq.f32": "9eeb096d8be0bb440980b2a7e4018f97e42e36b510ca4c82150ddd66bf7726a4"
+ }
+}
