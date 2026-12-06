@@ -28,7 +28,7 @@ side of the centre after 30 days.
 ## Run it
 ```
 python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
-make all          # every stage, ~5 minutes on an Apple M4
+make all          # every stage, a few minutes on an Apple M4
 make validate     # PREM model, diameter runs and the checks only
 ```
 Stages (`python run.py <stage>`): `prem`, `diameter`, `validate`, `implode`, `rotation`, `air`, `chords`, `passes`, `results`.
