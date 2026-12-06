@@ -440,6 +440,7 @@ def placeholder_table():
         put(f"WALL_DEPTH_{int(w)}M_KM", round(eq["hit_depth_m"][str(w)] / 1000, 2), None, f"rotation.prem.equator.hit_depth_m[{w}]")
     put("DRIFT_MAX_KM", round(eq["dmax_km"]), None, "rotation.prem.equator.dmax_km"); put("EXIT_OFF_KM", round(eq["exit_off_km"]), None, "rotation.prem.equator.exit_off_km")
     put("EXIT_EAST", eq["exit_east"], None, "rotation.prem.equator.exit_east")
+    put("T_EXIT_NOWALL", round(eq["t_exit"], 1), mmss(eq["t_exit"]), "rotation.prem.equator.t_exit (no walls: time to come up)")
     fr = rot["frictionless"]["prem"]; put("FRICTIONLESS_T", round(fr["t_equator"], 1), mmss(fr["t_equator"]), "rotation.frictionless.prem.t_equator")
     put("FRICTIONLESS_DT_S", round(fr["dt_s"], 1), None, "rotation.frictionless.prem.dt_s"); put("SIDE_G", round(fr["side_g_max"], 3), None, "rotation.frictionless.prem.side_g_max")
     put("POLE_DRIFT_M", rot["pole"]["dmax_m"], None, "rotation.pole.dmax_m")
@@ -465,6 +466,7 @@ def placeholder_table():
         for k in ("amp_day1_km", "amp_day7_km", "amp_day30_km", "passes_day1", "passes_day7", "pass_below_1000km", "pass_below_100km", "t_below_100km", "t_below_1000km"):
             put(f"PASS_{tag}_{k.upper()}", rr[k], None, f"passes.runs[f={rr['f']}].{k}")
     put("PERIOD_PREM", round(2 * dia["prem"]["t_one"], 1), mmss(2 * dia["prem"]["t_one"]), "2 x diameter.prem.t_one")
+    put("TRIPS_PER_DAY", round(86400 / (2 * dia["prem"]["t_one"]), 1), None, "86400 / (2 x diameter.prem.t_one): round trips a day")
     put("VALID_ALL", va["all_pass"], None, "validate.all_pass")
     return P
 
