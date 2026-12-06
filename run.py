@@ -255,7 +255,7 @@ def st_rotation():
     out = dict(widths_m=WIDTHS, omega=OM)
     for model in ("prem", "uniform"):
         r = rot_run(model, [0.0], 2700.0, keep_track=True)
-        tr = r["track"][:, :, 0]
+        tr = np.vstack([[[A, 0.0, 0.0]], r["track"][:, :, 0]])   # film row i = state at t = i s (the callback records after each step)
         out[model] = dict(equator=dict(hit_t={str(w): float(r["hit"][w][0]) for w in WIDTHS}, hit_depth_m={str(w): float(r["hit_depth"][w][0]) for w in WIDTHS},
                                        dmax_km=float(r["dmax"][0] / 1e3), t_dmax=float(r["t_dmax"][0]), t_exit=float(r["t_exit"][0]),
                                        exit_off_km=float(r["exit_off_km"][0]), exit_east=bool(r["exit_sign"][0] > 0),
@@ -284,11 +284,12 @@ def st_air():
                short_of_surface_km=short_km.tolist(), film=film_write("air_fan", samp[:, 0, :] / 1e3), film_dt=2.0)
     # sea-level air (f = 1): long run to the centre
     def sea(t1):
-        e1 = Events(1); thr = {}; xs = []
+        e1 = Events(1); thr = {}; xs = [A]   # track row i = t = 60 i s
         def cb(t, a, b):
             for lim in (1000e3, 100e3, 10e3, 1e3):
                 if lim not in thr and abs(b[0, 0]) < lim: thr[lim] = t + DT_LONG
-            if abs(t / 60.0 - round(t / 60.0)) < DT_LONG / 120: xs.append(float(b[0, 0]))
+            tn = t + DT_LONG
+            if abs(tn / 60.0 - round(tn / 60.0)) < DT_LONG / 120: xs.append(float(b[0, 0]))
             return e1(t, a, b, DT_LONG)
         _, yy = rk4(radial_rhs("prem", np.array([1.0])), np.array([[A], [0.0]]), t1, DT_LONG, cb=cb)
         return e1, thr, xs, yy
@@ -345,13 +346,14 @@ def st_chords():
 
 def st_passes():
     fs = np.array([0.0, 1e-7, 1e-6, 1e-5, 1e-4, 1e-3]); T1 = 30 * 86400.0
-    turns = [[] for _ in fs]; tturn = [[] for _ in fs]; trk = []
+    turns = [[] for _ in fs]; tturn = [[] for _ in fs]; trk = [np.full(len(fs), A)]
     f = radial_rhs("prem", fs)
     def cb(t, a, b):
         x0, v0 = a; x1, v1 = b; c = np.sign(v0) != np.sign(v1)
         for i in np.where(c & (v0 != 0))[0]:
             s = v0[i] / (v0[i] - v1[i]); turns[i].append(float(x0[i] + (x1[i] - x0[i]) * s)); tturn[i].append(float(t + s * DT_LONG))
-        if abs(t / 30.0 - round(t / 30.0)) < DT_LONG / 60: trk.append(b[0].copy())
+        tn = t + DT_LONG   # b is the state at the end of the step: film row i = t = 30 i s
+        if abs(tn / 30.0 - round(tn / 30.0)) < DT_LONG / 60: trk.append(b[0].copy())
         return True
     _, y = rk4(f, np.array([np.full(len(fs), A), np.zeros(len(fs))]), T1, DT_LONG, cb=cb)
     out = dict(f=fs.tolist(), T=T1, film=film_write("passes", np.array(trk) / 1e3), film_dt=30.0, runs=[])

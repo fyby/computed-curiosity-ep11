@@ -11,10 +11,10 @@
  "film": {
   "file": "film/passes.f32",
   "shape": [
-   86400,
+   86401,
    6
   ],
-  "sha256": "3766691531084679971b8a9fce79d86267d80d25fc141dae5d0ee32cd2f53005"
+  "sha256": "3d2278deee7662ef5ecae60c9d924aa4ab37cb762301a83f75cf06dcf6d7ab00"
  },
  "film_dt": 30.0,
  "runs": [
