@@ -1,6 +1,6 @@
 {
  "episode": "ep11",
- "generated": "2026-12-06 10:37:46",
+ "generated": "2026-12-06 12:06:19",
  "placeholders": {
   "T_UNIFORM": {
    "value": 2530.21,
@@ -181,6 +181,11 @@
    "value": false,
    "say": null,
    "src": "rotation.prem.equator.exit_east"
+  },
+  "T_EXIT_NOWALL": {
+   "value": 2292.7,
+   "say": "38:13",
+   "src": "rotation.prem.equator.t_exit (no walls: time to come up)"
   },
   "FRICTIONLESS_T": {
    "value": 2294.0,
@@ -661,6 +666,11 @@
    "value": 4581.3,
    "say": "76:21",
    "src": "2 x diameter.prem.t_one"
+  },
+  "TRIPS_PER_DAY": {
+   "value": 18.9,
+   "say": null,
+   "src": "86400 / (2 x diameter.prem.t_one): round trips a day"
   },
   "VALID_ALL": {
    "value": true,

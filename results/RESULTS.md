@@ -38,6 +38,7 @@
 | DRIFT_MAX_KM | 807 |  | rotation.prem.equator.dmax_km |
 | EXIT_OFF_KM | 809 |  | rotation.prem.equator.exit_off_km |
 | EXIT_EAST | False |  | rotation.prem.equator.exit_east |
+| T_EXIT_NOWALL | 2292.7 | 38:13 | rotation.prem.equator.t_exit (no walls: time to come up) |
 | FRICTIONLESS_T | 2294.0 | 38:14 | rotation.frictionless.prem.t_equator |
 | FRICTIONLESS_DT_S | 3.3 |  | rotation.frictionless.prem.dt_s |
 | SIDE_G | 0.147 |  | rotation.frictionless.prem.side_g_max |
@@ -134,4 +135,5 @@
 | PASS_F3_T_BELOW_100KM | 7126.322334419648 |  | passes.runs[f=0.001].t_below_100km |
 | PASS_F3_T_BELOW_1000KM | 5441.690600789138 |  | passes.runs[f=0.001].t_below_1000km |
 | PERIOD_PREM | 4581.3 | 76:21 | 2 x diameter.prem.t_one |
+| TRIPS_PER_DAY | 18.9 |  | 86400 / (2 x diameter.prem.t_one): round trips a day |
 | VALID_ALL | True |  | validate.all_pass |
