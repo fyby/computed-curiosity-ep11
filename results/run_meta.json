@@ -1,10 +1,10 @@
 {
- "commit": "unknown",
+ "commit": "1cf0d9a9ee1936f3b510c6348f5ea8a224699775",
  "python": "3.14.3",
  "numpy": "2.5.4",
  "machine": "arm64",
  "system": "macOS-27.2-arm64-arm-64bit-Mach-O",
- "generated": "2026-12-06 09:46:42",
+ "generated": "2026-12-06 09:47:09",
  "dt": 0.05,
  "dt_long": 0.5,
  "g_table_step_m": 100.0,
